@@ -1,6 +1,6 @@
 ﻿const http = require('http');
 const PORT = 8080;
-const VERSION = 'v1.0.0';
+const VERSION = 'v1.0.1';
 
 const server = http.createServer((req, res) => {
   res.writeHead(200);
